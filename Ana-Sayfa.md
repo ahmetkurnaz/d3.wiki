@@ -7,7 +7,7 @@
 * [Giriş](http://d3js.org/)
 * [[Örnek Galerisi|Gallery]]
 * [[Eğitimler ve Tartışmalar|Tutorials]]
-* [API Kaynağı - İngilizce](/mbostock/d3/wiki)
+* [API Kaynağı - İngilizce](/mbostock/d3/wiki/API-Reference)
 * [Yayım Notları](/mbostock/d3/releases)
 * [Eklentiler](/d3/d3-plugins)
 * [d3.js - Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
