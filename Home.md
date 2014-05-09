@@ -9,21 +9,20 @@
 * [[Eğitimler ve Tartışmalar|Tutorials]]
 * [API Kaynağı - İngilizce](/mbostock/d3/wiki/API-Reference)
 * [Yayım Notları](/mbostock/d3/releases)
-* [Plugins](/d3/d3-plugins)
+* [Eklentiler](/d3/d3-plugins)
 * [d3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
 * [d3-js Google Group](http://groups.google.com/group/d3-js)
+* [API Kaynağı - TÜRKÇE](/ahmetkurnaz/d3/wiki/API-Kaynak)
 * [한국어](https://github.com/zziuni/d3/wiki)
 * [日本語](/mbostock/d3/wiki/JP-Home)
 * [中文](/mbostock/d3/wiki/CN-Home)
 * [[API Reference (русскоязычная версия)]]
-* [API Kaynağı - TÜRKÇE](/ahmetkurnaz/d3/wiki/API-Kaynak)
 
 
-## Browser Support
+## Tarayıcı Desteği
+D3 "modern" tarayıcıları destekler, ki bu genellikle IE8 ver alt sürümler hariç herşeyi ifade eder. D3 Firefox, Chrome (Chromium), Safari (WebKit), Opera ve IE9 ile test edilmiştir. D3'ün parçaları eski tarayıcılarda çalışabilir, çünkü çekirdek D3 kütüphanesin asgari gereksinimleri şöyledir: JavaScript ve [W3C DOM](http://www.w3.org/DOM/) API. IE8 için, uyumluluk kütüphanesi [Aight](https://github.com/shawnbot/aight) önerilir. D3 [Selectors API](http://www.w3.org/TR/selectors-api/) Seviye 1'i kullanır, fakat siz uyumluluk için önyükleme [Sizzle](http://sizzlejs.com/) yapabilirsiniz. [SVG](http://www.w3.org/TR/SVG/) ve [CSS3 Transitions](http://www.w3.org/TR/css3-transitions/) kullanabilmek için güncel bir tarayıcıya ihtiyaç duyacaksınız. D3 bir uyumluluk katmanı değildir, dolayısıyla eğer tarayıcınız standartları desteklemezse hiç şansınız kalmamıştır. Üzgünüm!
 
-D3 supports so-called “modern” browsers, which generally means everything _except_ IE8 and below. D3 is tested against Firefox, Chrome (Chromium), Safari (WebKit), Opera and IE9. Parts of D3 may work in older browsers, as the core D3 library has minimal requirements: JavaScript and the [W3C DOM](http://www.w3.org/DOM/) API. For IE8, the compatibility library [Aight](https://github.com/shawnbot/aight) is recommended. D3 uses the [Selectors API](http://www.w3.org/TR/selectors-api/) Level 1, but you can preload [Sizzle](http://sizzlejs.com/) for compatibility. You'll need a modern browser to use [SVG](http://www.w3.org/TR/SVG/) and [CSS3 Transitions](http://www.w3.org/TR/css3-transitions/). D3 is not a compatibility layer, so if your browser doesn't support standards, you're out of luck. Sorry!
-
-D3 works in Node.js as well. See <https://groups.google.com/forum/#!msg/d3-js/JyldAkWkTvI/n8thanJeGvAJ> for details.
+D3 Node.js içinde de çalışır. Detaylar için bakınız <https://groups.google.com/forum/#!msg/d3-js/JyldAkWkTvI/n8thanJeGvAJ>
 
 ## Installing
 
