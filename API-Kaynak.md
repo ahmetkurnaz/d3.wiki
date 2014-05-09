@@ -1,19 +1,19 @@
-> [Wiki](Home) ▸ **API Reference**
+> [Viki](Home) ▸ **API Kaynak**
 
-Everything in D3 is scoped under the `d3` namespace.
+D3 içindeki her şey `d3` ad uzayı kapsamı altındadır.
 
-D3 uses [[semantic versioning|http://semver.org]]. You can find the current version of D3 as `d3.version`.
+D3 [[anlambilim çeşitlendirmesi|http://semver.org]] kullanır. D3'ün güncel versiyonunu `d3.version` şeklinde bulabilirsiniz.
 
-See one of:
+Birine bakın:
 
-* [Core](#d3-core) - selections, transitions, data, localization, colors, etc.
-* [Scales](#d3scale-scales) - convert between data and visual encodings
-* [SVG](#d3svg-svg) - utilities for creating Scalable Vector Graphics
-* [Time](#d3time-time) - parse or format times, compute calendar intervals, etc.
-* [Layouts](#d3layout-layouts) - derive secondary data for positioning elements
-* [Geography](#d3geo-geography) - project spherical coordinates, latitude & longitude math
-* [Geometry](#d3geom-geometry) - utilities for 2D geometry, such as Voronoi diagrams and quadtrees
-* [Behaviors](#d3behavior-behaviors) - reusable interaction behaviors
+* [Core](#d3-core) - seçimler, geçişler, veri, yerelleştirme, renkler, vs.
+* [Scales](#d3scale-scales) - veri ve görsel kodlamaları dönüştür
+* [SVG](#d3svg-svg) - Ölçeklenebilir Vektör Grafikleri (SVG) yaratmak için yardımcı yazılımlar
+* [Time](#d3time-time) - zamanı ayrıştır ya da biçimlendir, takvim aralıklarını hesapla, vs.
+* [Layouts](#d3layout-layouts) - elemanları konumlandırmak için ikincil datayı elde et
+* [Geography](#d3geo-geography) - küresel kordinatları hesapla, enlem & boylam matematiği
+* [Geometry](#d3geom-geometry) - 2 boyutlu geometri için yardımcı yazılımlar, örneğin Voronoi şemaları ve guadtree'leri
+* [Behaviors](#d3behavior-behaviors) - tekrar kullanılabilir etkileşim davranışları
 
 ## [d3 (core)](Core)
 
