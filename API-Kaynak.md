@@ -52,12 +52,12 @@ Birine bakın:
 * [[d3.touch|Selections#wiki-d3_touch]] - belirtilmiş bir taşıyıcı ile göreceli dokunma pozisyonuna döner.
 * [[d3.touches|Selections#wiki-d3_touches]] - belirtimiş bir taşıyıcı ile göreceli dokunma pozisyonlarına döner.
 
-### [Transitions](Transitions)
+### [Geçişler](Transitions)
+* [d3.transition](Transitions#wiki-d3_transition) - canlandırımlış bir geçiş başlat.
+* [transition.delay](Transitions#wiki-delay) - her eleman için ertelemeyi milisaniye cinsinden belirle.
+* [transition.duration](Transitions#wiki-duration) - her eleman süresini milisaniye cinsinden belirle.
+* [transition.ease](Transitions#wiki-ease) - geçiş yumuşatma fonksiyonunu belirle.
 
-* [d3.transition](Transitions#wiki-d3_transition) - start an animated transition.
-* [transition.delay](Transitions#wiki-delay) - specify per-element delay in milliseconds.
-* [transition.duration](Transitions#wiki-duration) - specify per-element duration in milliseconds.
-* [transition.ease](Transitions#wiki-ease) - specify transition easing function.
 * [transition.attr](Transitions#wiki-attr) - smoothly transition to the new attribute value.
 * [transition.attrTween](Transitions#wiki-attrTween) - smoothly transition between two attribute values.
 * [transition.style](Transitions#wiki-style) - smoothly transition to the new style property value.
