@@ -17,7 +17,7 @@ Birine bakın:
 
 ## [d3 (core)](Core)
 
-### [[Seçimler]]
+### [[Selections]]
 * [[d3.select|Selections#wiki-d3_select]] - varsayılan dökümandan bir eleman seç.
 * [[d3.selectAll|Selections#wiki-d3_selectAll]] - varsayılan dökümandan çoklu eleman seç.
 * [[selection.attr|Selections#wiki-attr]] - özellik değerlerini al ya da belirle.
