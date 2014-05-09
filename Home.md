@@ -7,7 +7,7 @@
 * [Giriş](http://d3js.org/)
 * [[Örnek Galerisi|Gallery]]
 * [[Eğitimler ve Tartışmalar|Tutorials]]
-* [API Kaynağı](/mbostock/d3/wiki/API-Reference)
+* [API Kaynağı - İngilizce](/mbostock/d3/wiki/API-Reference)
 * [Yayım Notları](/mbostock/d3/releases)
 * [Plugins](/d3/d3-plugins)
 * [d3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
@@ -16,6 +16,7 @@
 * [日本語](/mbostock/d3/wiki/JP-Home)
 * [中文](/mbostock/d3/wiki/CN-Home)
 * [[API Reference (русскоязычная версия)]]
+* [API Kaynağı - TÜRKÇE](/ahmetkurnaz/d3/wiki/API-Kaynak)
 
 
 ## Browser Support
