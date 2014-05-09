@@ -6,17 +6,13 @@
 
 * [Giriş](http://d3js.org/)
 * [[Örnek Galerisi|Gallery]]
+* [API Kaynağı - TÜRKÇE](/ahmetkurnaz/d3/wiki/API-Kaynak)
 * [[Eğitimler ve Tartışmalar|Tutorials]]
-* [API Kaynağı - İngilizce](/mbostock/d3/wiki/API-Reference)
 * [Yayım Notları](/mbostock/d3/releases)
 * [Eklentiler](/d3/d3-plugins)
 * [d3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
 * [d3-js Google Group](http://groups.google.com/group/d3-js)
-* [API Kaynağı - TÜRKÇE](/ahmetkurnaz/d3/wiki/API-Kaynak)
-* [한국어](https://github.com/zziuni/d3/wiki)
-* [日本語](/mbostock/d3/wiki/JP-Home)
-* [中文](/mbostock/d3/wiki/CN-Home)
-* [[API Reference (русскоязычная версия)]]
+
 
 
 ## Tarayıcı Desteği
