@@ -36,7 +36,7 @@ Ya da, en son sürüme doğrudan erişim için, bu kodu kopyalayın:
 <script src="http://d3js.org/d3.v3.min.js" charset="utf-8"></script>
 ```
 
-Ya da, eğer tüm havuzu testlerle birlikte istiyorsanız:
+Ya da, eğer tüm depoyu testlerle birlikte istiyorsanız:
 
 * <https://github.com/mbostock/d3/zipball/master>
 
