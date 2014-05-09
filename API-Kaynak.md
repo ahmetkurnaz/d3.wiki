@@ -17,41 +17,40 @@ Birine bakın:
 
 ## [d3 (core)](Core)
 
-### [[Selections]]
-
-* [[d3.select|Selections#wiki-d3_select]] - select an element from the current document.
-* [[d3.selectAll|Selections#wiki-d3_selectAll]] - select multiple elements from the current document.
-* [[selection.attr|Selections#wiki-attr]] - get or set attribute values.
-* [[selection.classed|Selections#wiki-classed]] - add or remove CSS classes.
-* [[selection.style|Selections#wiki-style]] - get or set style properties.
-* [[selection.property|Selections#wiki-property]] - get or set raw properties.
-* [[selection.text|Selections#wiki-text]] - get or set text content.
-* [[selection.html|Selections#wiki-html]] - get or set inner HTML content.
-* [[selection.append|Selections#wiki-append]] - create and append new elements.
-* [[selection.insert|Selections#wiki-insert]] - create and insert new elements before existing elements.
-* [[selection.remove|Selections#wiki-remove]] - remove elements from the document.
-* [[selection.data|Selections#wiki-data]] - get or set data for a group of elements, while computing a relational join.
-* [[selection.enter|Selections#wiki-enter]] - returns placeholders for missing elements.
-* [[selection.exit|Selections#wiki-exit]] - returns elements that are no longer needed.
-* [[selection.datum|Selections#wiki-datum]] - get or set data for individual elements, without computing a join.
-* [[selection.filter|Selections#wiki-filter]] - filter a selection based on data.
-* [[selection.sort|Selections#wiki-sort]] - sort elements in the document based on data.
-* [[selection.order|Selections#wiki-order]] - reorders elements in the document to match the selection.
-* [[selection.on|Selections#wiki-on]] - add or remove event listeners for interaction.
-* [[selection.transition|Selections#wiki-transition]] - start a transition on the selected elements.
-* [selection.interrupt](Selections#wiki-interrupt) - immediately interrupt the current transition, if any.
-* [[selection.each|Selections#wiki-each]] - call a function for each selected element.
-* [[selection.call|Selections#wiki-call]] - call a function passing in the current selection.
-* [[selection.empty|Selections#wiki-empty]] - returns true if the selection is empty.
-* [[selection.node|Selections#wiki-node]] - returns the first node in the selection.
-* [selection.size](Selections#wiki-size) - returns the number of elements in the selection.
-* [[selection.select|Selections#wiki-select]] - subselect a descendant element for each selected element.
-* [[selection.selectAll|Selections#wiki-selectAll]] - subselect multiple descendants for each selected element.
-* [[d3.selection|Selections#wiki-d3_selection]] - augment the selection prototype, or test instance types.
-* [[d3.event|Selections#wiki-d3_event]] - access the current user event for interaction.
-* [[d3.mouse|Selections#wiki-d3_mouse]] - gets the mouse position relative to a specified container.
-* [[d3.touch|Selections#wiki-d3_touch]] - gets a touch position relative to a specified container.
-* [[d3.touches|Selections#wiki-d3_touches]] - gets the touch positions relative to a specified container.
+### [[Seçimler]]
+* [[d3.select|Selections#wiki-d3_select]] - varsayılan dökümandan bir eleman seç.
+* [[d3.selectAll|Selections#wiki-d3_selectAll]] - varsayılan dökümandan çoklu eleman seç.
+* [[selection.attr|Selections#wiki-attr]] - özellik değerlerini al ya da belirle.
+* [[selection.classed|Selections#wiki-classed]] - CSS sınıfları ekle ya da sil.
+* [[selection.style|Selections#wiki-style]] - stil özelliklerini al ya da belirle.
+* [[selection.property|Selections#wiki-property]] - işlenmemiş özellikleri al ya da belirle.
+* [[selection.text|Selections#wiki-text]] - yazı içeriğini al ya da belirle.
+* [[selection.html|Selections#wiki-html]] - içsel HTML içeriğini al ya da belirle.
+* [[selection.append|Selections#wiki-append]] - yeni elemanları yarat ve iliştir.
+* [[selection.insert|Selections#wiki-insert]] - varolan elemanlardan önce yeni elemanlar yarat ve iliştir.
+* [[selection.remove|Selections#wiki-remove]] - dökümandan elemanları sil.
+* [[selection.data|Selections#wiki-data]] - bir ilişkisel birleştirme hesaplarken, bir grup eleman için veriyi al ya da belirle.
+* [[selection.enter|Selections#wiki-enter]] - eksik elemanlar için yertutucuya döner.
+* [[selection.exit|Selections#wiki-exit]] - artık ihtiyaç duyulmayan elemanlara döner.
+* [[selection.datum|Selections#wiki-datum]] - bir birleştirme hesaplamadan bireysel elemanlar için veri al ya da belirle.
+* [[selection.filter|Selections#wiki-filter]] - veri tabanlı bir seçimi filtrele.
+* [[selection.sort|Selections#wiki-sort]] - veri tabanlı elemanları dökümanda sıralar.
+* [[selection.order|Selections#wiki-order]] - dökümanda seçimle eşleşmesi için elemanları tekrar düzenler.
+* [[selection.on|Selections#wiki-on]] - etkileşim için olay dinleyicisi ekle ya da sil.
+* [[selection.transition|Selections#wiki-transition]] - seçilen elemanlar üzerinde bir geçiş başlat.
+* [selection.interrupt](Selections#wiki-interrupt) - varsayılan geçişi derhal durdur, eğer varsa.
+* [[selection.each|Selections#wiki-each]] - seçilen her element için bir fonksiyon çağır.
+* [[selection.call|Selections#wiki-call]] - varsayılan seçimde geçen bir fonksiyon çağır.
+* [[selection.empty|Selections#wiki-empty]] - eğer seçim boşsa doğru döner.
+* [[selection.node|Selections#wiki-node]] - seçimde ilk boğuma döner.
+* [selection.size](Selections#wiki-size) - seçimdeki eleman sayısına döner.
+* [[selection.select|Selections#wiki-select]] - seçilen her eleman için bir oğul eleman altseçimi.
+* [[selection.selectAll|Selections#wiki-selectAll]] - seçilen her eleman için çoklu oğul eleman altseçimi.
+* [[d3.selection|Selections#wiki-d3_selection]] - seçim prototipini genişlet, veya örnek tiplerini test et.
+* [[d3.event|Selections#wiki-d3_event]] - etkileşim için varsayılan kullanıcı olayına eriş.
+* [[d3.mouse|Selections#wiki-d3_mouse]] - belirtilmiş bir taşıyıcı ile göreceli fare pozisyonuna döner.
+* [[d3.touch|Selections#wiki-d3_touch]] - belirtilmiş bir taşıyıcı ile göreceli dokunma pozisyonuna döner.
+* [[d3.touches|Selections#wiki-d3_touches]] - belirtimiş bir taşıyıcı ile göreceli dokunma pozisyonlarına döner.
 
 ### [Transitions](Transitions)
 
