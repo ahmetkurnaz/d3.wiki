@@ -1,6 +1,6 @@
 > **Viki**
 
-**D3.js** is a JavaScript library for manipulating documents based on data. **D3** helps you bring data to life using HTML, SVG and CSS. D3’s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
+**D3.js** veri tabanlı dökümanlarınızı değiştirmeniz için bir JavaScript kütüphanesidir. **D3** size HTML, SVG ve CSS kullanarak verileri hayata geçirmeniz için yardım eder. D3'ün web standartlarına vurgusu, güçlü görselleştirme bileşenleri ve DOM değişimine veri-güdümlü bir yaklaşımla, uğraşmanıza gerek kalmadan modern tarayıcılarla tam uyumlu tescilli bir arayüz verir.
 
 ## Resources
 
