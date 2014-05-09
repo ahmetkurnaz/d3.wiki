@@ -2,7 +2,7 @@
 
 **D3.js** veri tabanlı dökümanlarınızı değiştirmeniz için bir JavaScript kütüphanesidir. **D3** size HTML, SVG ve CSS kullanarak verileri hayata geçirmeniz için yardım eder. D3'ün web standartlarına vurgusu, güçlü görselleştirme bileşenleri ve DOM değişimine veri-güdümlü bir yaklaşımla, uğraşmanıza gerek kalmadan modern tarayıcılarla tam uyumlu tescilli bir arayüz verir.
 
-## Resources
+## Kaynaklar
 
 * [Giriş](http://d3js.org/)
 * [[Örnek Galerisi|Gallery]]
@@ -24,33 +24,33 @@ D3 "modern" tarayıcıları destekler, ki bu genellikle IE8 ver alt sürümler h
 
 D3 Node.js içinde de çalışır. Detaylar için bakınız <https://groups.google.com/forum/#!msg/d3-js/JyldAkWkTvI/n8thanJeGvAJ>
 
-## Installing
+## Yükleme
 
-Download the latest version here:
+En son versiyonu buradan indirin: 
 
 * <https://github.com/mbostock/d3/releases>
 
-Or, to link directly to the latest release, copy this snippet:
+Ya da, en son sürüme doğrudan erişim için, bu kodu kopyalayın:
 
 ```html
 <script src="http://d3js.org/d3.v3.min.js" charset="utf-8"></script>
 ```
 
-Or, if you want the full repository including tests:
+Ya da, eğer tüm havuzu testlerle birlikte istiyorsanız:
 
 * <https://github.com/mbostock/d3/zipball/master>
 
-When developing locally, note that your browser may enforce strict permissions for reading files out of the local file system. **If you use [d3.xhr](wiki/Requests) locally (including d3.json et al.), you must have a local web server.** For example, you can run Python's built-in server:
+Yerel olarak geliştirirken, tarayıcınız yerel belge sisteminden dosya okumak için katı izinler zorlayabilir. **Eğer siz [d3.xhr](wiki/Requests)'i yerel olarak kullanıyorsanız (d3.json et al.), mutlaka yerel bir sunucuya sahip olmalısınız.** Örneğin, Python'un yerleşik sunucusunu şu şekilde çalıştırabilirsiniz:
 
     python -m SimpleHTTPServer 8888 &
 
-or for Python 3+
+ya da Python 3+ için
 
     python -m http.server 8888 &
 
-Once this is running, go to <http://localhost:8888/>.
+Bu çalıştığında, <http://localhost:8888/>'e gidin.
 
-D3 supports the asynchronous module definition (AMD) API. For example, if you use [RequireJS](http://requirejs.org/), you may load as follows:
+D3 eşzamansız modül tanımını (AMD) API destekler. Örneğin, eğer [RequireJS](http://requirejs.org/) kullanıyorsanız, şu şekilde yükleyebilirsiniz:
 
 ```js
 require.config({paths: {d3: "http://d3js.org/d3.v3.min"}});
@@ -60,19 +60,19 @@ require(["d3"], function(d3) {
 });
 ```
 
-## Modifying
+## Değiştirme
 
-If you want to modify how D3 is implemented, click the "Fork" button in the top-right corner of this page, and then clone your fork from the command line by replacing *username* with your GitHub username:
+Eğer D3'ün yaşama geçirilme biçimini değiştirmek istiyorsanız, bu sayfanın sağ üst köşesinde yer alan "Fork" düğmesine basın, ve daha sonra fork'unuzu *kulanıcıadı*nı kendi GitHub kullanıcı adınızla değiştirerek  komut satırından klonlayın: 
 
 ```bash
-git clone git://github.com/username/d3.git
+git clone git://github.com/kullanıcıadı/d3.git
 ```
 
-The D3 repository should work out of the box if you just want to create new visualizations using D3. On the other hand, if you want to extend D3 with new features, fix bugs, or run tests, you should [fork the D3 repository](/mbostock/d3), and install [Node.js](http://nodejs.org/) (version 0.10.x or higher). From the root directory of this repository, you can then install D3's dependencies:
+Eğer D3 kullanarak yalnızca yeni görselleştirmeler yaratmak istiyorsazız, D3 deposu ilk izlenimde çalışmalı. Öte yandan, eğer D3'ü yeni özelliklerle geliştirmek istiyorsanız, böcekleri düzeltin, ya da testleri çalıştırın, şunları yapmalısınız [fork D3 deposu](/mbostock/d3) ve [Node.js](http://nodejs.org/) (versiyon 0.10.x veya daha yüksek) yükle. Bu deponın kök dizininden D3'ün bağımlılıklarını yükleyebilirsiniz:
 
     npm install
 
-To run the tests, use:
+Testleri çalıştırmak için şunu kullanın:
 
     make test
 
