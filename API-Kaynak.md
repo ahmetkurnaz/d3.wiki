@@ -57,41 +57,40 @@ Birine bakın:
 * [transition.delay](Transitions#wiki-delay) - her eleman için ertelemeyi milisaniye cinsinden belirle.
 * [transition.duration](Transitions#wiki-duration) - her eleman süresini milisaniye cinsinden belirle.
 * [transition.ease](Transitions#wiki-ease) - geçiş yumuşatma fonksiyonunu belirle.
-
-* [transition.attr](Transitions#wiki-attr) - smoothly transition to the new attribute value.
-* [transition.attrTween](Transitions#wiki-attrTween) - smoothly transition between two attribute values.
-* [transition.style](Transitions#wiki-style) - smoothly transition to the new style property value.
-* [transition.styleTween](Transitions#wiki-styleTween) - smoothly transition between two style property values.
-* [transition.text](Transitions#wiki-text) - set the text content when the transition starts.
-* [transition.tween](Transitions#wiki-tween) - specify a custom tween operator to run as part of the transition.
-* [transition.select](Transitions#wiki-select) - start a transition on a descendant element for each selected element.
-* [transition.selectAll](Transitions#wiki-selectAll) - start a transition on multiple descendants for each selected element.
-* [transition.filter](Transitions#wiki-filter) - filter a transition based on data.
-* [transition.transition](Transitions#wiki-transition) - when this transition ends, start another one on the same elements.
-* [transition.remove](Transitions#wiki-remove) - remove selected elements at the end of a transition.
-* [transition.empty](Transitions#wiki-empty) - returns true if the transition is empty.
-* [transition.node](Transitions#wiki-node) - returns the first node in the transition.
-* [transition.size](Transitions#wiki-size) - returns the number of elements in the selection.
-* [transition.each](Transitions#wiki-each) - add a listener for transition end events.
-* [transition.call](Transitions#wiki-call) - call a function passing in the current transition.
-* [d3.ease](Transitions#wiki-d3_ease) - customize transition timing.
-* [ease](Transitions#wiki-_ease) - a parametric easing function.
-* [d3.timer](Transitions#wiki-d3_timer) - start a custom animation timer.
-* [d3.timer.flush](Transitions#wiki-d3_timer_flush) - immediately execute any zero-delay timers.
-* [d3.interpolate](Transitions#wiki-d3_interpolate) - interpolate two values.
-* [interpolate](Transitions#wiki-_interpolate) - a parametric interpolation function.
-* [d3.interpolateNumber](Transitions#wiki-d3_interpolateNumber) - interpolate two numbers.
-* [d3.interpolateRound](Transitions#wiki-d3_interpolateRound) - interpolate two integers.
-* [d3.interpolateString](Transitions#wiki-d3_interpolateString) - interpolate two strings.
-* [d3.interpolateRgb](Transitions#wiki-d3_interpolateRgb) - interpolate two RGB colors.
-* [d3.interpolateHsl](Transitions#wiki-d3_interpolateHsl) - interpolate two HSL colors.
-* [d3.interpolateLab](Transitions#wiki-d3_interpolateLab) - interpolate two L\*a\*b\* colors.
-* [d3.interpolateHcl](Transitions#wiki-d3_interpolateHcl) - interpolate two HCL colors.
-* [d3.interpolateArray](Transitions#wiki-d3_interpolateArray) - interpolate two arrays of values.
-* [d3.interpolateObject](Transitions#wiki-d3_interpolateObject) - interpolate two arbitrary objects.
-* [d3.interpolateTransform](Transitions#wiki-d3_interpolateTransform) - interpolate two 2D matrix transforms.
-* [d3.interpolateZoom](Transitions#wiki-d3_interpolateZoom) - zoom and pan between two points smoothly.
-* [d3.interpolators](Transitions#wiki-d3_interpolators) - register a custom interpolator.
+* [transition.attr](Transitions#wiki-attr) - yeni özellik değerine düzgün geçiş yap.
+* [transition.attrTween](Transitions#wiki-attrTween) - iki özellik değeri arasında düzgün geçiş yap.
+* [transition.style](Transitions#wiki-style) - yeni stil özellik değerine düzgün geçiş yap.
+* [transition.styleTween](Transitions#wiki-styleTween) - iki stil özellik değeri arasında düzgün geçiş yap.
+* [transition.text](Transitions#wiki-text) - geçiş başladığında metin içeriğini belirle.
+* [transition.tween](Transitions#wiki-tween) - geçişin bir parçası olarak çalıştırmak için özel bir ikiz işletmen tanımla.
+* [transition.select](Transitions#wiki-select) - seçilen her eleman için oğul eleman üzerine bir geçiş başlat.
+* [transition.selectAll](Transitions#wiki-selectAll) - seçilen her eleman için çoklu oğul elemanlar için bir geçiş başlat.
+* [transition.filter](Transitions#wiki-filter) - veri tabanlı bir geçişi filtrele.
+* [transition.transition](Transitions#wiki-transition) - bu geçiş bittiğinde aynı eleman üzerinde diğer bir geçiş başlat.
+* [transition.remove](Transitions#wiki-remove) - seçilen elemanı geçişin sonunda sil.
+* [transition.empty](Transitions#wiki-empty) - eğer geçiş boşsa doğruya döner.
+* [transition.node](Transitions#wiki-node) - geçişteki ilk boğuma döner.
+* [transition.size](Transitions#wiki-size) - seçimdeki elemanların sayısına döner.
+* [transition.each](Transitions#wiki-each) - geçiş bitimli olaylar için bir dinleyici ekle.
+* [transition.call](Transitions#wiki-call) - varsayılan geçişe geçen bir fonksiyon çağır.
+* [d3.ease](Transitions#wiki-d3_ease) - geçiş zamanlamasını özelleştir.
+* [ease](Transitions#wiki-_ease) - parametrik yumuşatma fonksiyonu.
+* [d3.timer](Transitions#wiki-d3_timer) - zamanlayıcı üzerine özel bir animasyon başlat.
+* [d3.timer.flush](Transitions#wiki-d3_timer_flush) - herhangi bir sıfı-erteleme zamanlayıcısını derhal çalıştır.
+* [d3.interpolate](Transitions#wiki-d3_interpolate) - iki değeri interpole et.
+* [interpolate](Transitions#wiki-_interpolate) - parametrik bir interpole etme fonksiyonu.
+* [d3.interpolateNumber](Transitions#wiki-d3_interpolateNumber) - iki sayıyı interpole et.
+* [d3.interpolateRound](Transitions#wiki-d3_interpolateRound) - iki tamsayıyı interpole et.
+* [d3.interpolateString](Transitions#wiki-d3_interpolateString) - iki dizgiyi interpole et.
+* [d3.interpolateRgb](Transitions#wiki-d3_interpolateRgb) - iki RGB rengini interpole et.
+* [d3.interpolateHsl](Transitions#wiki-d3_interpolateHsl) - iki HSL rengini interpole et.
+* [d3.interpolateLab](Transitions#wiki-d3_interpolateLab) - interpolate iki L\*a\*b\* rengini.
+* [d3.interpolateHcl](Transitions#wiki-d3_interpolateHcl) - two HCL colors interpolate et.
+* [d3.interpolateArray](Transitions#wiki-d3_interpolateArray) - iki dizini değerlerini interpole et.
+* [d3.interpolateObject](Transitions#wiki-d3_interpolateObject) - iki rastgele objeyi interpole et.
+* [d3.interpolateTransform](Transitions#wiki-d3_interpolateTransform) - iki 2D matriks biçimini interpole et.
+* [d3.interpolateZoom](Transitions#wiki-d3_interpolateZoom) - iki nokta arasında düzgün biçimde yaklaş ve kamerayı çevir.
+* [d3.interpolators](Transitions#wiki-d3_interpolators) - özel bir interpole ediciyi kaydet.
 
 ### [[Working with Arrays|Arrays]]
 
