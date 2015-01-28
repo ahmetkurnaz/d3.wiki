@@ -94,21 +94,21 @@ Birine bakın:
 
 ### [[Working with Arrays|Arrays]]
 
-* [[d3.ascending|Arrays#wiki-d3_ascending]] - compare two values for sorting.
-* [[d3.descending|Arrays#wiki-d3_descending]] - compare two values for sorting.
-* [[d3.min|Arrays#wiki-d3_min]] - find the minimum value in an array.
-* [[d3.max|Arrays#wiki-d3_max]] - find the maximum value in an array.
-* [[d3.extent|Arrays#wiki-d3_extent]] - find the minimum and maximum value in an array.
-* [[d3.sum|Arrays#wiki-d3_sum]] - compute the sum of an array of numbers.
-* [[d3.mean|Arrays#wiki-d3_mean]] - compute the arithmetic mean of an array of numbers.
-* [[d3.median|Arrays#wiki-d3_median]] - compute the median of an array of numbers (the 0.5-quantile).
-* [[d3.quantile|Arrays#wiki-d3_quantile]] - compute a quantile for a sorted array of numbers.
-* [[d3.bisect|Arrays#wiki-d3_bisect]] - search for a value in a sorted array.
-* [[d3.bisectRight|Arrays#wiki-d3_bisectRight]] - search for a value in a sorted array.
-* [[d3.bisectLeft|Arrays#wiki-d3_bisectLeft]] - search for a value in a sorted array.
-* [[d3.bisector|Arrays#wiki-d3_bisector]] - bisect using an accessor or comparator.
-* [d3.shuffle](Arrays#wiki-d3_shuffle) - randomize the order of an array.
-* [[d3.permute|Arrays#wiki-d3_permute]] - reorder an array of elements according to an array of indexes.
+* [[d3.ascending|Arrays#wiki-d3_ascending]] - iki değeri sıralama için karşılaştır.
+* [[d3.descending|Arrays#wiki-d3_descending]] -iki değeri sıralama için karşılaştır.
+* [[d3.min|Arrays#wiki-d3_min]] - array içindeki en küçük değeri bul.
+* [[d3.max|Arrays#wiki-d3_max]] - array içindeki en büyük değeri bul.
+* [[d3.extent|Arrays#wiki-d3_extent]] - array içindeki en büyük ve en küçük değeri bul.
+* [[d3.sum|Arrays#wiki-d3_sum]] - sayı arrayindeki değerleri topla.
+* [[d3.mean|Arrays#wiki-d3_mean]] - sayı arrayindeki değerlerin aritmetik ortalamasını hesapla.
+* [[d3.median|Arrays#wiki-d3_median]] - sayı arrayinin ortasındaki değeri bul (yüzde 0.5).
+* [[d3.quantile|Arrays#wiki-d3_quantile]] - sıralanmış bir sayı arrayi için yüzde değeri hesapla.
+* [[d3.bisect|Arrays#wiki-d3_bisect]] - sıralanmış bir array içinde bir değer ara.
+* [[d3.bisectRight|Arrays#wiki-d3_bisectRight]] - sıralanmış bir array içinde bir değer ara.
+* [[d3.bisectLeft|Arrays#wiki-d3_bisectLeft]] - sıralanmış bir array içinde bir değer ara.
+* [[d3.bisector|Arrays#wiki-d3_bisector]] - accessor veya comperator kullanarak ikiye ayır.
+* [d3.shuffle](Arrays#wiki-d3_shuffle) - arrayin dizilişini rasgele hale getir.
+* [[d3.permute|Arrays#wiki-d3_permute]] - bir arrayin dizilişini bir başka arrayin içeriğine göre düzenle.
 * [[d3.zip|Arrays#wiki-d3_zip]] - transpose a variable number of arrays.
 * [[d3.transpose|Arrays#wiki-d3_transpose]] - transpose an array of arrays.
 * [[d3.pairs|Arrays#wiki-d3_pairs]] - returns an array of adjacent pairs of elements.
